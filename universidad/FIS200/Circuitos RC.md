@@ -4,8 +4,7 @@ aliases:
 tags:
 date: "Dec 08 2026"
 ---
-
-## 14. Circuitos RC (carga y descarga de un capacitor)
+## Circuitos RC (carga y descarga de un capacitor)
 
 **Qué es (en simple):** un circuito con una resistencia y un capacitor en serie. El capacitor no se llena de golpe: la resistencia frena el flujo de carga, así que se llena (o se vacía) poco a poco. Al principio entra mucha corriente y, a medida que el capacitor se llena, la corriente va disminuyendo hasta cero. Es como llenar un balde con una manguera angosta: al inicio el agua entra rápido y al final apenas gotea.
 

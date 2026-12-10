@@ -5,7 +5,7 @@ tags:
 date: "Dec 08 2026"
 ---
 
-## 18. Ley de Biot-Savart
+## Ley de Biot-Savart
 
 **Qué es (en simple):** dice cómo una corriente crea campo magnético a su alrededor. Se imagina el cable dividido en pedacitos diminutos; cada pedacito aporta un poquito de campo, y el campo total es la suma de todos los aportes. El campo es más fuerte cerca del cable y se debilita con la distancia.
 
@@ -50,46 +50,6 @@ Centro de un arco de circunferencia (ángulo $\theta$ en radianes):
 $$B = \frac{\mu_0\,I\,\theta}{4\pi\,R}$$
 
 **Idea útil:** el campo del cable recto baja como $1/r$; si duplicas la distancia, el campo se reduce a la mitad. Para varios cables, los campos se suman como vectores (superposición).
-
----
-
-## 19. Ley de Ampère
-
-**Qué es (en simple):** es el "atajo" para calcular el campo magnético cuando hay mucha simetría, igual que la ley de Gauss lo es para el campo eléctrico. Se imagina un lazo cerrado alrededor de las corrientes: lo que "circula" el campo magnético a lo largo del lazo depende solo de la corriente total que atraviesa ese lazo.
-
-**Qué nos permite calcular:** el campo de cables rectos gruesos o delgados, solenoides y toroides, sin hacer integrales complicadas.
-
-**Por qué es importante:** es una de las ecuaciones fundamentales del electromagnetismo (ecuaciones de Maxwell) y explica cómo funcionan los electroimanes y los transformadores.
-
-**Cómo se aplica a un objeto:** para un solenoide (un alambre enrollado como resorte), se obtiene que el campo dentro es uniforme y proporcional a la corriente y al número de vueltas por metro. Por eso se usa para fabricar electroimanes.
-
-**Ecuaciones:**
-
-Ley de Ampère:
-
-$$\oint \vec{B}\cdot d\vec{l} = \mu_0\,I_{enc}$$
-
-### Resultados típicos
-
-Cable recto largo (fuera del cable, $r$ = distancia al eje):
-
-$$B = \frac{\mu_0\,I}{2\pi\,r}$$
-
-Cable recto grueso de radio $R$ con corriente uniforme (dentro del cable, $r < R$):
-
-$$B = \frac{\mu_0\,I\,r}{2\pi\,R^2}$$
-
-Solenoide largo ($n = N/L$ vueltas por metro, campo dentro; afuera es casi cero):
-
-$$B = \mu_0\,n\,I = \mu_0\,\frac{N}{L}\,I$$
-
-Toroide ($N$ vueltas, $r$ = distancia al centro del toroide, dentro del anillo):
-
-$$B = \frac{\mu_0\,N\,I}{2\pi\,r}$$
-
-**Idea útil:** para aumentar el campo de un solenoide, se aumenta la corriente o el número de vueltas por metro. Si se coloca un núcleo de hierro dentro, el campo aumenta muchas veces.
-
----
 
 ## 20. Fuerza entre dos cables paralelos
 

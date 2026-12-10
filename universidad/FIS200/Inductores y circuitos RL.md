@@ -5,7 +5,7 @@ tags:
 date: "Dec 08 2026"
 ---
 
-## 26. Autoinductancia e inductores
+## Autoinductancia e inductores
 
 **Qué es (en simple):** un inductor (bobina) es un cable enrollado que se resiste a que su corriente **cambie**. Si intentas aumentar la corriente, la bobina genera un voltaje que se opone, y si intentas bajarla, genera un voltaje que la mantiene. Es como la inercia en la mecánica: un objeto pesado cuesta ponerlo en movimiento y cuesta frenarlo. La corriente por una bobina no puede saltar de golpe.
 
@@ -63,7 +63,7 @@ Comparación con el campo eléctrico:
 
 ---
 
-## 28. Circuitos RL
+## Circuitos RL
 
 **Qué es (en simple):** un circuito con una resistencia y una bobina en serie. Es el equivalente del circuito RC, pero con la **corriente** en vez del voltaje: al cerrar el interruptor, la bobina frena el aumento de la corriente y esta sube poco a poco hasta su valor final.
 

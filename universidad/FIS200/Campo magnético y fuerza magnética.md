@@ -7,7 +7,7 @@ date: "Dec 08 2026"
 
 # Magnetismo
 
-## 15. Campo magnético
+## Campo magnético
 
 **Qué es (en simple):** así como una carga crea un campo eléctrico a su alrededor, las **cargas en movimiento** (corrientes) y los imanes crean un campo magnético. Es una zona de influencia que empuja a otras cargas **que se están moviendo**: una carga quieta no siente ninguna fuerza magnética.
 
@@ -32,7 +32,7 @@ $$\oint \vec{B}\cdot d\vec{A} = 0$$
 
 ---
 
-## 16. Fuerza magnética sobre una carga en movimiento
+## Fuerza magnética sobre una carga en movimiento
 
 **Qué es (en simple):** una carga que se mueve dentro de un campo magnético recibe un empujón lateral. La dirección se halla con la **regla de la mano derecha**: dedos en la dirección de $\vec{v}$, se giran hacia $\vec{B}$, y el pulgar indica la fuerza (si la carga es positiva; si es negativa, la fuerza va al revés).
 
@@ -88,7 +88,7 @@ $$\Delta V_H = \frac{I\,B}{n\,q\,t}$$
 
 ---
 
-## 17. Fuerza magnética sobre un cable con corriente
+## Fuerza magnética sobre un cable con corriente
 
 **Qué es (en simple):** una corriente es un montón de cargas en movimiento, así que un cable con corriente dentro de un campo magnético también recibe un empujón lateral. Es la fuerza que hace girar los motores eléctricos.
 
