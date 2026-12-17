@@ -6,7 +6,7 @@ date: "Dec 09 2026"
 ---
 # Circuitos de corriente alterna (CA)
 
-## 33. Corriente alterna y valores rms
+## 33. Corriente alterna y valores rms(root-mean-square)
 
 **Qué es (en simple):** en la corriente alterna, el voltaje y la corriente cambian de sentido de forma periódica, siguiendo una onda sinusoidal. Es la que llega a las casas (60 Hz en unos países y 50 Hz en otros). Como el valor cambia todo el tiempo, se usa un valor "equivalente" llamado **rms**: el que produciría el mismo calentamiento que una corriente continua.
 
