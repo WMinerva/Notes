@@ -3,8 +3,8 @@ import java.util.Scanner;
 public class Sumatoria {
     private int n;
 
-    public Sumatoria(int n) {
-        this.n = n;
+    public Sumatoria(int num) {
+        n = num;
     }
 
     public Double cacularSumatoria() {
