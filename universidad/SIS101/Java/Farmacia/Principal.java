@@ -40,7 +40,5 @@ public class Principal {
 
         System.out.println("Resumen compra");
         System.out.println("El total de la compra es: " + comp.getTotalCompra());
-
     }
-
 }
