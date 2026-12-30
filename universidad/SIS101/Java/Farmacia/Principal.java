@@ -6,8 +6,8 @@ public class Principal {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        Producto p1 = new Producto("Pracetamol", 4.0, 100);
-        Producto p2 = new Producto("Aspirina", 2.0, 50);
+        Producto p1 = new Producto("Paracetamol ", 4.0, 100);
+        Producto p2 = new Producto("Aspirina ", 2.0, 50);
 
         Compra comp = new Compra(0.0);
 

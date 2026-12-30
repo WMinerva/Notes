@@ -26,7 +26,7 @@ public class Main {
                     int a = sc.nextInt();
                     System.out.println("Ingrese el segundo numero:");
                     int b = sc.nextInt();
-                    System.out.println("El MCD es: " + String.format(".2f", aritmetico.calcularMCD(a, b)));
+                    System.out.println("El MCD es: " + aritmetico.calcularMCD(a, b));
                     break;
 
                 case 2:
@@ -41,7 +41,8 @@ public class Main {
 
                     Punto p1 = new Punto(x1, y1);
                     Punto p2 = new Punto(x2, y2);
-                    System.out.println("La distancia es: " + geometrico.calcularDistancia(p1, p2));
+                    System.out
+                            .println("La distancia es: " + String.format("%.2f", geometrico.calcularDistancia(p1, p2)));
                     break;
 
                 case 3:
